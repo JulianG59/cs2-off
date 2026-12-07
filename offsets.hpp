@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-01 01:03:05.454691300 UTC
+// 2026-12-07 22:59:32.806447700 UTC
 
 #pragma once
 
@@ -30,7 +30,7 @@ namespace cs2_dumper {
         }
         // Module: engine2.dll
         namespace engine2_dll {
-            constexpr std::ptrdiff_t dwBuildNumber = 0x6B2D1C;
+            constexpr std::ptrdiff_t dwBuildNumber = 0x6B2D18;
             constexpr std::ptrdiff_t dwNetworkGameClient = 0x9AFB70;
             constexpr std::ptrdiff_t dwNetworkGameClient_clientTickCount = 0x398;
             constexpr std::ptrdiff_t dwNetworkGameClient_deltaTick = 0x24C;
